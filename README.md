@@ -1,7 +1,7 @@
 ## Bem-Vindo, sou Felipe Estival
 - 💻 Estudante Engenharia de Software
 - 📫 felipemauroestival@gmail.com
-- 📚 Atualmente Estudando Backend com Python, Django, APIs REST, SQL Server
+- 📚 Atualmente Estudando Backend com Spring boot, Django, APIs REST
 
 
 <a href="https://www.instagram.com/felipemestival/" target="_blank">
